@@ -2,13 +2,10 @@
 
 <br>
 
-#### *Welcome to the one org that holds my personal projects (if you are looking for technical projects, check [here](https://github.com/future-ai-org) for all things AI science and physics, [here](https://github.com/cypherpunk-symposium) for cypherpunk, blockchain, and general computer science hacking, and [here](https://github.com/urani-trade) for my Solana blockchain DEX short-lived venture).*
+#### *Welcome to the one org that holds my personal projects (if you are looking for technical projects, check [here](https://github.com/NULLSTAR-org) for what I am building, [here](https://github.com/future-ai-org) for all things AI science and physics, [here](https://github.com/cypherpunk-symposium) for cypherpunk, blockchain, and general computer science hacking, and [here](https://github.com/urani-trade) for my Solana blockchain DEX short-lived venture).*
 
 
 > [!TIP]
-> Check out my posts in December 2026: [A Guide to Multi-Agent SWE Straight Outta SF](https://marina.nullstar.fun/blog/report_multi_agents.html) · [Towards a SotA Data Layer for Agentic Memory](https://marina.nullstar.fun/blog/idea_documents_to_agents.html) · [Herding My Coding Agents on Omarchy](https://marina.nullstar.fun/blog/idea_herding.html) · [This Month’s Creative Story on Matrix](https://matrix.nullstar.fun/?note=story-december-2026) · [Load up your Matrix](https://nullstar.games/news/mymatrix/)
-
-> [!IMPORTANT]
 > 🌞 Load up your [Matrix](https://mymatrix.fun)!
 
 <br>
